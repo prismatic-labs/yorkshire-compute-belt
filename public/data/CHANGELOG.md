@@ -2,6 +2,18 @@
 
 Corrections and material figure changes. Newest first.
 
+## 2026-12-07: December review
+
+- Wilton International: `proposed` → `approved`. Redcar and Cleveland granted full permission R/2026/0337/FFM on 29 October 2026 for up to 75,000 m² on a 15.5 ha site. Site area now from the officer report (38.3 acres, was 38 from press). The planning documents give no megawatt figure, so the 280 MW stays as the developers' stated size. Cooling and grid connection now cited to the energy statement and officer report.
+- Ferrybridge: `proposed` → `approved`. Wakefield approved reserved matters for a four-building data centre campus on Zone A (23/00100/REM01) on 11 July 2025. The record had linked 22/02485/HYB, which is a different site (Park Road / M62, Castleford), and the 4 October 2024 consent date from the October audit belonged to that site; both are removed. Site area now from the officer report (16.2 ha, 40.0 acres).
+- Skelton Grange: `proposed` → `in_planning`. The live Leeds register page for 25/06139/FU is now linked; it shows no decision yet, so the site is not listed as approved.
+- Drax: added the 3 November 2026 partnership with Brookfield and Radiant, the consultation that closed on 3 December 2026, and the government's rejection of the York and North Yorkshire AI Growth Zone bid (October 2026). Phase 1 stays at up to 100 MW. The 500 MW and GW-scale ambitions are logged as claims and not counted. The earlier "operation by 2027" claim is marked no longer stated.
+- Teesworks: added National Grid's outline application for a 400 kV substation (R/2026/0711/OOM, undecided) and the reported sale of 73.3 acres at Dorman Point to National Grid.
+- Elsham: still `in_planning`. The register shows no decision on 7 December 2026; consultation reopened in September 2026 after an addendum and a corrected carbon footprint statement.
+- AI Growth Zone overlay: the York and North Yorkshire bid is no longer drawn and is listed as not selected; added the Hartlepool and Darlington bid (January 2026). Designated zones checked against GOV.UK.
+- Research page: checklist brought up to date (it still showed Drax at up to 1,000 MW and Humber at 386 MW after the October corrections). Conesby (Rivington Energy) and Tract's Stockton-on-Tees Technology Park listed as not yet on the map: neither has a planning application or a stated size.
+- Checked with no change: Humber Tech Park, Eggborough, Deep Green Bradford and Latos Preston Farm (council references for the last two still to find), aql Leeds.
+
 ## 2026-10-05 — Audit corrections
 
 - Regional total: split into megawatts in planning documents and megawatts stated only by operators. The old "≥2,681 MW" mixed Elsham's planning-document IT load with operator ambitions, and no running site has a megawatt figure.

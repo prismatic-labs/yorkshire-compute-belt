@@ -7,12 +7,12 @@ const checklist = [
   {
     site: "Microsoft Skelton Grange",
     ref: "25/06139/FU",
-    url: null as string | null,
-    urlLabel: null as string | null,
-    urlNote: "No lasting case page yet (only Leeds search)",
+    url: "https://publicaccess.leeds.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=T4A09CJBGY100" as string | null,
+    urlLabel: "Leeds register" as string | null,
+    urlNote: null as string | null,
     power: "Not disclosed",
     notes:
-      "Leeds Plans Panel resolution to grant reported April 2026 (Harworth / press). Still listed as proposed until a live Public Access URL is linked.",
+      "Plans Panel resolved to grant on 23 April 2026, subject to a section 106 agreement. The register shows no decision yet (checked 2026-12-07); listed as in planning.",
   },
   {
     site: "Microsoft Eggborough",
@@ -29,9 +29,9 @@ const checklist = [
     url: null,
     urlLabel: null,
     urlNote: "No live URL yet",
-    power: "100 MW phase 1 · up to 1,000 MW stated",
+    power: "Up to 100 MW phase 1 (stated)",
     notes:
-      "Figures from press and company materials, not yet a live council planning page. Whether a full environmental impact assessment is needed is disputed.",
+      "Application not yet lodged; consultation closed 3 December 2026. The 500 MW and GW-scale figures announced with Brookfield and Radiant in November 2026 are ambitions and are not counted. The government turned down the AI Growth Zone bid built around the site in October 2026.",
   },
   {
     site: "Elsham Tech Park",
@@ -41,7 +41,7 @@ const checklist = [
     urlNote: null,
     power: "Up to 1,000 MW for computing equipment (outline)",
     notes:
-      "Committee minded to approve Mar 2026, but the portal records no decision issued (checked 2026-07-15); listed as in planning. Farmland including best and most versatile grades.",
+      "Committee minded to approve Mar 2026. The register still shows no decision (checked 2026-12-07) after consultation reopened in September 2026; listed as in planning. Farmland including best and most versatile grades.",
   },
   {
     site: "Humber Tech Park",
@@ -49,8 +49,8 @@ const checklist = [
     url: "https://apps.northlincs.gov.uk/application/pa-2024-584",
     urlLabel: "Open portal",
     urlNote: null,
-    power: "386 MW (stated / reporting)",
-    notes: "Outline permission Aug 2024 (North Lincs). Acreage still to confirm against drawings.",
+    power: "Up to 384 MW of IT load (planning statement)",
+    notes: "Outline permission Aug 2024 (North Lincolnshire). Site of 76 ha from the planning statement.",
   },
   {
     site: "Deep Green Bradford",
@@ -60,27 +60,27 @@ const checklist = [
     urlNote: "No live URL yet",
     power: "5.6 MW stated",
     notes:
-      "Bradford approval reported May 2026 (operator / BBC). Still listed as proposed until a live portal URL is linked.",
+      "Deep Green announced Bradford's approval on 14 May 2026. Council reference still to find; listed as proposed until the council page is linked.",
   },
   {
-    site: "Mountpark Ferrybridge (data-centre plot)",
-    ref: "22/02485/HYB (wider site)",
-    url: "https://planning.wakefield.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=RMF1XRQQ06E00",
+    site: "Ferrybridge data centre campus (Mountpark Zone A)",
+    ref: "23/00100/REM01",
+    url: "https://planning.wakefield.gov.uk/online-applications/applicationDetails.do?activeTab=summary&keyVal=SLRJDFQQG9V00",
     urlLabel: "Wakefield portal",
     urlNote: null,
     power: "Not disclosed",
     notes:
-      "About 40 acres (Zone A) reported for a data centre within the Ferrybridge coal-yard redevelopment. Linked consent is the wider Mountpark hybrid; megawatts, operator, and Zone A red-line still to confirm.",
+      "Reserved matters for four data centre buildings on Zone A (16.2 ha) approved 11 July 2025. Operator and megawatts not disclosed. Earlier versions linked 22/02485/HYB, which is a different site in Castleford.",
   },
   {
     site: "Wilton International (Phase 1)",
-    ref: "R/2026/0183/SC",
-    url: "https://planning.redcar-cleveland.gov.uk/Planning/Display/R/2026/0183/SC",
-    urlLabel: "Redcar portal (screening)",
+    ref: "R/2026/0337/FFM",
+    url: "https://planning.redcar-cleveland.gov.uk/Planning/Display/R/2026/0337/FFM",
+    urlLabel: "Redcar portal",
     urlNote: null,
     power: "Up to 280 MW stated (Phase 1)",
     notes:
-      "Sembcorp Energy UK / Digital Reef. Live portal page is EIA screening (EIA not required). Full-app Display R/2026/0183/FF redirects; stays proposed until a resolving full-application URL is linked. Page-level MW citations still needed.",
+      "Sembcorp Energy UK / Digital Reef. Full permission granted 29 October 2026 for up to 75,000 m² on 15.5 ha. The planning documents give no megawatt figure; 280 MW is the developers' stated size.",
   },
   {
     site: "Teesworks data centre campus",
@@ -90,7 +90,7 @@ const checklist = [
     urlNote: null,
     power: "Not disclosed",
     notes:
-      "Reserved matters approved Aug 2025, extending over ~462,419 m² (≈115 acres; site extent as reported, not floorspace). Megawatts still missing in materials reviewed. BP withdrew the competing H2Teesside scheme in Dec 2025.",
+      "Reserved matters approved Aug 2025, extending over ~462,419 m² (≈115 acres; site extent as reported, not floorspace). Megawatts still missing in materials reviewed. BP withdrew the competing H2Teesside scheme in Dec 2025. National Grid has applied for a 400 kV substation nearby (R/2026/0711/OOM, undecided).",
   },
   {
     site: "Latos Preston Farm (Stockton)",
@@ -100,7 +100,7 @@ const checklist = [
     urlNote: "No live URL yet",
     power: "Up to 9.5 MW IT stated",
     notes:
-      "Operator and local press reported Stockton approval Sep 2025 (Westland Way / Preston Farm). Same bar as Deep Green: stays proposed until a live Public Access URL is linked.",
+      "Operator and local press reported Stockton approval Sep 2025 (Westland Way / Preston Farm). Council reference still to find; stays proposed until the council page is linked.",
   },
 ];
 
@@ -119,13 +119,11 @@ I request information about planning application 25/06139/FU (Microsoft / Skelto
 
 Please provide:
 
-1. The lasting public web address (or the council’s internal case ID) that opens this application’s live page on the Public Access planning system, not only the generic search form.
+1. The decision notice, committee report, and any officer report recommending grant or resolution-to-grant, with document titles and dates.
 
-2. The decision notice, committee report, and any officer report recommending grant or resolution-to-grant, with document titles and dates.
+2. Any Environmental Statement chapters, energy statements, or utilities/infrastructure notes that state megawatt capacity, grid connection size, water demand, or cooling method for this development (or confirmation that no such figures appear in the application documents held).
 
-3. Any Environmental Statement chapters, energy statements, or utilities/infrastructure notes that state megawatt capacity, grid connection size, water demand, or cooling method for this development (or confirmation that no such figures appear in the application documents held).
-
-4. If any item is already published, please give the direct document URL on Public Access rather than attaching duplicates.
+3. If any item is already published, please give the direct document URL on Public Access rather than attaching duplicates.
 
 I am happy to receive the response electronically. If the cost limit applies, please advise how to refine the request. This is for a public-interest project assembling sourced environmental figures for regional data centre proposals (The Yorkshire Compute Belt).
 
@@ -231,7 +229,15 @@ Yours faithfully,
     <h2 class="font-display text-xl m-0">Not yet on the map</h2>
     <ul class="mt-3 max-w-2xl space-y-2">
       <li>
-        Conesby / Scunthorpe campus ideas on the Humber side: only once a live planning page and stated size exist.
+        Conesby Data Centre Campus, north of Scunthorpe (Rivington Energy): pre-application consultation ran to
+        31 May 2026; no application or published size yet
+        (<a href="https://rivingtonenergy.co.uk/data-centres/" rel="noopener noreferrer">Rivington Energy</a>).
+      </li>
+      <li>
+        Stockton-on-Tees Technology Park (Tract): up to 13 data centre buildings proposed on farmland off Darlington
+        Back Lane and Yarm Back Lane, with consultation events on 1 and 3 December 2026 ahead of an outline
+        application; no application or megawatt figure yet
+        (<a href="https://www.planninggeek.co.uk/2026/stockton-data-centre/" rel="noopener noreferrer">Planning Geek</a>).
       </li>
       <li>
         Older smaller Tees Valley consents (for example a reported ~48 MW former chemicals-plant campus) if still
@@ -251,16 +257,13 @@ Yours faithfully,
     <h2 class="font-display text-xl m-0">Outstanding before we treat figures as fully checked</h2>
     <ol class="mt-3 max-w-2xl space-y-2">
       <li>Save an archived copy of every source link when we add it.</li>
-      <li>Find lasting council planning pages for Skelton, Deep Green, Drax, Eggborough, and Latos Preston Farm, then update statuses where that allows.</li>
+      <li>Find lasting council planning pages for Deep Green, Drax, Eggborough, and Latos Preston Farm, then update statuses where that allows.</li>
       <li>Cite exact pages inside planning PDFs, not only committee-report summaries.</li>
       <li>Check map pins against the official site-boundary drawings in each application.</li>
       <li>Confirm Humber acreage and megawatts against PA/2024/584 documents, not press alone.</li>
+      <li>Ferrybridge: find who the data-centre operator is and whether any later application states megawatts.</li>
       <li>
-        Ferrybridge: confirm the Zone A boundary, who the data-centre operator is, and whether a separate
-        application states megawatts (the linked consent is the wider Mountpark hybrid).
-      </li>
-      <li>
-        Teesside: page-level megawatt citations for Wilton Phase 1; find a stated MW figure for Teesworks if one exists in the application pack; find a lasting Stockton Public Access URL for Latos Preston Farm.
+        Teesside: Wilton's planning documents give no megawatt figure, so 280 MW stays the developers' statement; find a stated MW figure for Teesworks if one exists in the application pack; find a lasting Stockton Public Access URL for Latos Preston Farm.
       </li>
     </ol>
   </section>
@@ -284,7 +287,7 @@ Yours faithfully,
 
     <h3 class="font-display text-lg m-0 mt-8" id="foi-leeds">Leeds City Council · Skelton Grange</h3>
     <p class="text-sm text-[var(--muted)] mt-2 max-w-2xl">
-      Goal: a lasting link to the live planning case page for application 25/06139/FU, plus any power, water, or cooling figures on file.
+      Goal: the decision notice for application 25/06139/FU once issued, plus any power, water, or cooling figures on file.
     </p>
     <pre class="mt-3 max-w-3xl overflow-x-auto text-xs leading-relaxed bg-white/50 border border-[var(--line)] p-4 whitespace-pre-wrap font-mono text-[var(--ink)]">{leedsLetter}</pre>
 

@@ -182,10 +182,16 @@ export default function SiteMap({ sites, baseUrl, center, zoom }: Props) {
       for (const zone of AIGZ_ZONES) {
         const el = document.createElement("span");
         el.className = "ycb-zone-label";
-        el.textContent = `${zone.name} · AIGZ bid`;
+        el.textContent = `${zone.label ?? zone.name} · AIGZ bid`;
         el.style.display = "none";
-        const marker = new maplibregl.Marker({ element: el, anchor: "center" })
-          .setLngLat(zone.centre)
+        // Labels above or below a circle keep crowded areas (Teesside) readable.
+        const dLat = zone.radiusKm / 111.32;
+        const [lng, lat] = zone.centre;
+        const at = zone.labelAt ?? "centre";
+        const anchor = at === "north" ? "bottom" : at === "south" ? "top" : "center";
+        const labelLat = at === "north" ? lat + dLat : at === "south" ? lat - dLat : lat;
+        const marker = new maplibregl.Marker({ element: el, anchor, offset: [0, at === "north" ? -2 : at === "south" ? 2 : 0] })
+          .setLngLat([lng, labelLat])
           .addTo(map);
         zoneMarkersRef.current.push(marker);
       }

@@ -15,6 +15,10 @@ export interface AigzZone {
   lead: string;
   centre: [number, number];
   radiusKm: number;
+  /** Short map label; defaults to the name. */
+  label?: string;
+  /** Where the map label sits: on the centre (default), above or below the circle. */
+  labelAt?: "centre" | "north" | "south";
   note: string;
   source: { title: string; url: string };
 }
@@ -37,13 +41,14 @@ export const AIGZ_ZONES: AigzZone[] = [
     id: "north-lincolnshire",
     name: "Northern Lincolnshire",
     status: "bid",
-    lead: "Humber Tech Park, near Scunthorpe",
-    centre: [-0.65, 53.59],
-    radiusKm: 13,
-    note: "North Lincolnshire Council bid for a multi-gigawatt zone anchored on the proposed Humber Tech Park.",
+    lead: "Humber Tech Park (South Killingholme) and British Steel land at Scunthorpe",
+    centre: [-0.44, 53.615],
+    radiusKm: 14,
+    labelAt: "south",
+    note: "Bid led by North Lincolnshire Council with the developer Greystoke for four AI data centre campuses (up to 2.5 GW claimed). Humber Tech Park is the first; another is on unused land at British Steel's Scunthorpe plant. The circle spans those two sites.",
     source: {
-      title: "North Lincolnshire Council",
-      url: "https://www.northlincs.gov.uk/news/council-bids-to-bring-artificial-intelligence-growth-zone-to-northern-lincolnshire",
+      title: "Northern Lincolnshire AI Growth Zone",
+      url: "https://www.northernlincolnshireaigrowthzone.com/",
     },
   },
   {
@@ -53,6 +58,7 @@ export const AIGZ_ZONES: AigzZone[] = [
     lead: "Teesworks freeport, near Middlesbrough",
     centre: [-1.13, 54.58],
     radiusKm: 10,
+    labelAt: "south",
     note: "Candidate championed by the Tees Valley Combined Authority, centred on a large data-centre proposal on the former Teesworks steelworks.",
     source: {
       title: "Place North East",
@@ -66,6 +72,8 @@ export const AIGZ_ZONES: AigzZone[] = [
     lead: "Queens Meadow Business Park, Hartlepool",
     centre: [-1.231, 54.649],
     radiusKm: 4,
+    label: "Hartlepool",
+    labelAt: "north",
     note: "Bid from a partnership including Hellens Group, made in January 2026 and covering two sites; the second is drawn at Burtree Garden Village, Darlington. The bidders cite more than 450 MVA of secured power.",
     source: {
       title: "Bdaily",
@@ -79,6 +87,8 @@ export const AIGZ_ZONES: AigzZone[] = [
     lead: "Burtree Garden Village, Darlington",
     centre: [-1.57, 54.56],
     radiusKm: 4,
+    label: "Darlington",
+    labelAt: "north",
     note: "Second site of the same bid; land at the planned Burtree Garden Village on the north-west edge of Darlington.",
     source: {
       title: "Bdaily",
